@@ -23,7 +23,7 @@ pipeline {
         stage('Verify') {
             steps {
                 sh 'sleep 5'
-                sh 'curl -f http://localhost:8001/health'
+                sh 'curl -f http://host.docker.internal:8001/health'
             }
         }
     }
